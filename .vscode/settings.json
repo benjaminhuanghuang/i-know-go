@@ -16,11 +16,20 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "explorer.compactFolders": false,
-  "prisma-smart-formatter.typescript.defaultFormatter": "esbenp.prettier-vscode",
-  "prisma-smart-formatter.typescriptreact.defaultFormatter": "esbenp.prettier-vscode",
   "[markdown]": {
     "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
   },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "go.formatTool": "gofmt",
+  "go.lintTool": "golangci-lint",
+  "go.testFlags": ["-race"],
   "workbench.browser.openLocalhostLinks": false,
   "files.associations": {
     "**/z_playground/**": "plaintext"
